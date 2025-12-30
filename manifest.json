@@ -1,0 +1,10 @@
+{
+  "id": "syncsidian",
+  "name": "Syncsidian",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Resolve Syncthing conflicts with git-style merge visualization. Detects sync conflicts and provides Simple, Unified, and 3-Way merge views.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}

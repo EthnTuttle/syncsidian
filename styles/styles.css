@@ -1,0 +1,623 @@
+/**
+ * Syncsidian Styles
+ */
+
+/* ============================================
+   Sidebar Styles
+   ============================================ */
+
+.syncsidian-sidebar {
+  padding: 10px;
+}
+
+.syncsidian-sidebar-header {
+  margin-bottom: 15px;
+}
+
+.syncsidian-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.syncsidian-header-row h4 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.syncsidian-count-badge {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.syncsidian-refresh-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.syncsidian-refresh-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* Empty State */
+.syncsidian-empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-muted);
+}
+
+.syncsidian-empty-icon {
+  margin-bottom: 10px;
+}
+
+.syncsidian-empty-icon svg {
+  width: 48px;
+  height: 48px;
+  color: var(--text-success);
+}
+
+.syncsidian-empty-text {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.syncsidian-empty-subtext {
+  font-size: 12px;
+}
+
+/* Conflict List */
+.syncsidian-conflict-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.syncsidian-conflict-item {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.syncsidian-conflict-item:hover {
+  background: var(--background-modifier-hover);
+}
+
+.syncsidian-file-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.syncsidian-file-icon svg {
+  width: 16px;
+  height: 16px;
+  color: var(--text-muted);
+}
+
+.syncsidian-file-name {
+  font-weight: 600;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.syncsidian-conflict-badge {
+  background: var(--text-error);
+  color: white;
+  padding: 1px 6px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.syncsidian-file-path {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.syncsidian-conflict-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.syncsidian-timestamp {
+  font-size: 11px;
+  background: var(--background-primary);
+  padding: 2px 8px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.syncsidian-device-id {
+  font-family: var(--font-monospace);
+  color: var(--text-accent);
+}
+
+.syncsidian-date {
+  color: var(--text-muted);
+}
+
+.syncsidian-more-conflicts {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.syncsidian-item-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.syncsidian-action-btn {
+  flex: 1;
+}
+
+.syncsidian-resolve-btn {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.syncsidian-resolve-btn:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.syncsidian-quick-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.syncsidian-quick-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.syncsidian-quick-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* ============================================
+   Merge View Styles
+   ============================================ */
+
+.syncsidian-merge-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 16px;
+}
+
+.syncsidian-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.syncsidian-toolbar .syncsidian-file-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.syncsidian-filename {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.syncsidian-merge-type {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--background-secondary);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.syncsidian-conflict-count {
+  font-size: 12px;
+  color: var(--text-error);
+  background: var(--background-modifier-error);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.syncsidian-mode-toggle {
+  display: flex;
+  gap: 4px;
+  background: var(--background-secondary);
+  padding: 4px;
+  border-radius: 8px;
+}
+
+.syncsidian-mode-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.15s ease;
+}
+
+.syncsidian-mode-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.syncsidian-mode-btn.active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.syncsidian-mode-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.syncsidian-merge-content {
+  flex: 1;
+  overflow: auto;
+  margin-bottom: 16px;
+}
+
+/* Simple View */
+.syncsidian-simple-view {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.syncsidian-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.syncsidian-column {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.syncsidian-column h5 {
+  margin: 0 0 8px 0;
+}
+
+.syncsidian-column-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.syncsidian-preview {
+  max-height: 300px;
+  overflow: auto;
+  margin-bottom: 12px;
+}
+
+.syncsidian-code-preview {
+  background: var(--background-primary);
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.syncsidian-accept-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.syncsidian-accept-local {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.syncsidian-accept-remote {
+  background: var(--text-warning);
+  color: white;
+}
+
+.syncsidian-accept-btn:hover {
+  opacity: 0.9;
+}
+
+.syncsidian-divider {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.syncsidian-edit-option {
+  text-align: center;
+}
+
+.syncsidian-edit-btn {
+  background: var(--background-secondary);
+  border: 2px dashed var(--background-modifier-border);
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.syncsidian-edit-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.syncsidian-edit-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+/* Unified View */
+.syncsidian-unified-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.syncsidian-diff-container {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 8px;
+  font-family: var(--font-monospace);
+  font-size: 12px;
+  overflow: auto;
+  max-height: 400px;
+}
+
+.syncsidian-diff-line {
+  display: flex;
+  align-items: flex-start;
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+.syncsidian-diff-equal {
+  color: var(--text-normal);
+}
+
+.syncsidian-diff-insert {
+  background: var(--background-modifier-success);
+  color: var(--text-success);
+}
+
+.syncsidian-diff-delete {
+  background: var(--background-modifier-error);
+  color: var(--text-error);
+}
+
+.syncsidian-line-num {
+  width: 40px;
+  text-align: right;
+  padding-right: 8px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.syncsidian-change-indicator {
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
+  font-weight: bold;
+}
+
+.syncsidian-line-content {
+  flex: 1;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.syncsidian-diff-stats {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.syncsidian-insertions {
+  color: var(--text-success);
+}
+
+.syncsidian-deletions {
+  color: var(--text-error);
+}
+
+.syncsidian-editor-section h5,
+.syncsidian-result-section h5 {
+  margin: 0 0 8px 0;
+}
+
+.syncsidian-merge-editor {
+  width: 100%;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 12px;
+  font-family: var(--font-monospace);
+  font-size: 12px;
+  resize: vertical;
+  color: var(--text-normal);
+}
+
+.syncsidian-conflict-warning {
+  background: var(--background-modifier-error);
+  color: var(--text-error);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.syncsidian-ready-to-save {
+  background: var(--background-modifier-success);
+  color: var(--text-success);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Three-Panel View */
+.syncsidian-three-panel-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.syncsidian-panels-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.syncsidian-panel {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.syncsidian-panel h5 {
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.syncsidian-panel-content {
+  background: var(--background-primary);
+  padding: 8px;
+  border-radius: 4px;
+  font-family: var(--font-monospace);
+  font-size: 11px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 200px;
+  overflow: auto;
+  margin: 0;
+}
+
+.syncsidian-no-base {
+  color: var(--text-muted);
+  font-style: italic;
+  font-size: 12px;
+}
+
+.syncsidian-base-panel {
+  border-left: 3px solid var(--text-muted);
+}
+
+.syncsidian-local-panel {
+  border-left: 3px solid var(--interactive-accent);
+}
+
+.syncsidian-remote-panel {
+  border-left: 3px solid var(--text-warning);
+}
+
+.syncsidian-quick-resolve {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.syncsidian-quick-resolve button {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.syncsidian-quick-resolve button:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* Action Buttons */
+.syncsidian-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.syncsidian-cancel-btn {
+  padding: 8px 20px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.syncsidian-save-btn {
+  padding: 8px 20px;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.syncsidian-save-btn:hover {
+  background: var(--interactive-accent-hover);
+}
+
+/* No Conflict State */
+.syncsidian-no-conflict {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-muted);
+}
+
+.syncsidian-hint {
+  font-size: 12px;
+}
